@@ -6,7 +6,17 @@ public class Gerente extends Funcionario {
         this.setor = setor;
     }
 
+    @Override 
+    public void aumentarSalario(double percentual) {
+        super.aumentarSalario(percentual + 10); 
+    }
+
     public String getSetor() {
         return setor;
+    }
+
+    @Override
+    public String toString() {
+        return super.toString() + "\nSetor: " + setor;
     }
 }

@@ -9,4 +9,9 @@ public class Assistente extends Funcionario {
     public double getAdicional() {
         return adicional;
     }
+
+    @Override
+    public String toString() {
+        return super.toString() + "\nAdicional: " + adicional;
+    }
 }

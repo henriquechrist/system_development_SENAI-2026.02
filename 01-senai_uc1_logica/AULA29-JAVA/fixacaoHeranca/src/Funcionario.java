@@ -15,6 +15,10 @@ public class Funcionario {
         System.out.println("Salário: " + salario);
     }
 
+    public void aumentarSalario(double percentual) {
+        salario += salario * (percentual / 100);
+    }
+
     public String getNome() {
         return nome;
     }
@@ -25,5 +29,12 @@ public class Funcionario {
 
     public double getSalario() {
         return salario;
+    }
+
+    @Override
+    public String toString() {
+        return "Nome: " + nome
+                + "\nCPF: " + cpf
+                + "\nSalario: " + salario;
     }
 }
